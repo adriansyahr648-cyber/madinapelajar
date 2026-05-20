@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakinah's Cute Portfolio ✨</title>
+    <!-- Google Fonts untuk font yang bulat dan lucu -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-color: #FFF5F5;
+            --card-color: #FFFFFF;
+            --primary-pink: #FFB7B2;
+            --primary-yellow: #FFDAC1;
+            --primary-blue: #B5E2FA;
+            --text-dark: #4A4A4A;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .portfolio-card {
+            background: var(--card-color);
+            max-width: 450px;
+            width: 100%;
+            border-radius: 30px;
+            box-shadow: 0 10px 20px rgba(255, 183, 178, 0.3);
+            overflow: hidden;
+            border: 4px solid var(--primary-pink);
+            position: relative;
+        }
+
+        /* Dekorasi stiker bulat di pojok */
+        .portfolio-card::before {
+            content: '✨';
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 24px;
+        }
+
+        /* Header / Foto Profil */
+        .header {
+            background: linear-gradient(135deg, var(--primary-pink), var(--primary-yellow));
+            padding: 40px 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 5px solid white;
+            background-color: #eee;
+            object-fit: cover;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        }
+
+        .header h1 {
+            font-family: 'Fredoka', sans-serif;
+            margin: 15px 0 5px 0;
+            color: #fff;
+            font-size: 28px;
+            text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.1);
+        }
+
+        .header .badge {
+            background: white;
+            color: #FF9AA2;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+            display: inline-block;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+        }
+
+        /* Konten Isi */
+        .content {
+            padding: 30px 25px;
+        }
+
+        .section-title {
+            font-family: 'Fredoka', sans-serif;
+            color: #FF9AA2;
+            font-size: 18px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .info-box {
+            background-color: #FFF9F9;
+            border-left: 4px solid var(--primary-pink);
+            padding: 15px;
+            border-radius: 0 15px 15px 0;
+            margin-bottom: 20px;
+        }
+
+        .info-item {
+            margin-bottom: 10px;
+            font-size: 15px;
+        }
+
+        .info-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-item strong {
+            color: #5A5A5A;
+        }
+
+        /* Bagian Hobby & Prinsip */
+        .hobby-box {
+            background-color: #F0F9FF;
+            border-left: 4px solid var(--primary-blue);
+            padding: 15px;
+            border-radius: 0 15px 15px 0;
+            margin-bottom: 20px;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .quote-box {
+            background: linear-gradient(135deg, #FFF5E4, #FFE3E3);
+            padding: 20px;
+            border-radius: 20px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 18px;
+            color: #6C5B7B;
+            border: 2px dashed var(--primary-pink);
+            line-height: 1.4;
+        }
+
+        /* Footer Lucu */
+        .footer {
+            text-align: center;
+            padding: 15px;
+            font-size: 12px;
+            color: #A0A0A0;
+            background-color: #FAF8F8;
+            border-top: 1px ease #EEE;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="portfolio-card">
+        <!-- Bagian Atas / Foto -->
+        <div class="header">
+            <img class="profile-img" src="sakina.jpg" alt="Foto Sakinah">
+            <h1>Sakinah Al-Madinah</h1>
+            <span class="badge">💻 X TKJ 2 Student</span>
+        </div>
+
+        <!-- Bagian Biodata -->
+        <div class="content">
+            <div class="section-title">🌸 Biodata Diri</div>
+            <div class="info-box">
+                <div class="info-item"><strong>TTL:</strong> 01 Juni 2010</div>
+                <div class="info-item"><strong>Orang Tua:</strong> </div>
+                <div class="info-item" style="padding-left: 15px; font-size: 14px; color: #666;">
+                    • Ibu: Ratna Dg Caya <br>
+                    • Ayah: Junu Dg Nai
+                </div>
+            </div>
+
+            <div class="section-title">☕ My Hobby</div>
+            <div class="hobby-box">
+                <strong>Nongkrong & Socializing ✨</strong><br>
+                Nongkrong bukan sekadar kumpul, tapi cara seru buat berbagi cerita, cari inspirasi, dan mempererat koneksi pertemanan!
+            </div>
+
+            <div class="section-title">📌 Prinsip Hidup</div>
+            <div class="quote-box">
+                "Ingin menjadi orang yang sukses ✨"
+            </div>
+        </div>
+
+        <!-- Bagian Footer -->
+        <div class="footer">
+            Made with ♡ by Sakinah | Semangat Meraih Sukses! 🚀
+        </div>
+    </div>
+
+</body>
+</html>
